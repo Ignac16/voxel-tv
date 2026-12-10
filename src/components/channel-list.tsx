@@ -1,9 +1,18 @@
-import React, { useRef, useState } from 'react';
-import { StyleSheet, View, ScrollView, TouchableOpacity, Dimensions, Image } from 'react-native';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
+import {
+  Dimensions,
+  Image,
+  NativeScrollEvent,
+  NativeSyntheticEvent,
+  ScrollView,
+  StyleSheet,
+  TouchableOpacity,
+  View,
+} from 'react-native';
 import { ThemedText } from '@/components/themed-text';
 import { ThemedView } from '@/components/themed-view';
 import { Spacing } from '@/constants/theme';
-import { Channel, loadChannels } from '@/utils/loadChannels';
+import type { Channel } from '@/utils/loadChannels';
 
 const { width: SCREEN_WIDTH } = Dimensions.get('window');
 const CHANNELS_PER_PAGE = 2;
@@ -50,6 +59,23 @@ export function ChannelList({ channels, onChannelPress }: ChannelListProps) {
 
   const totalPages = Math.ceil(channels.length / CHANNELS_PER_PAGE);
 
+  const pages = useMemo(
+    () =>
+      Array.from({ length: totalPages }, (_, pageIndex) =>
+        channels.slice(pageIndex * CHANNELS_PER_PAGE, (pageIndex + 1) * CHANNELS_PER_PAGE),
+      ),
+    [channels, totalPages],
+  );
+
+  // Si el filtrado reduce las páginas, la página actual puede quedar fuera de rango.
+  useEffect(() => {
+    if (currentIndex > totalPages - 1) {
+      const clamped = Math.max(totalPages - 1, 0);
+      setCurrentIndex(clamped);
+      scrollViewRef.current?.scrollTo({ x: clamped * SCREEN_WIDTH, animated: false });
+    }
+  }, [currentIndex, totalPages]);
+
   const handleScrollLeft = () => {
     if (currentIndex > 0) {
       const newIndex = currentIndex - 1;
@@ -72,7 +98,7 @@ export function ChannelList({ channels, onChannelPress }: ChannelListProps) {
     }
   };
 
-  const handleMomentumScrollEnd = (event: any) => {
+  const handleMomentumScrollEnd = (event: NativeSyntheticEvent<NativeScrollEvent>) => {
     const offsetX = event.nativeEvent.contentOffset.x;
     const newIndex = Math.round(offsetX / SCREEN_WIDTH);
     setCurrentIndex(newIndex);
@@ -99,13 +125,11 @@ export function ChannelList({ channels, onChannelPress }: ChannelListProps) {
         style={styles.scrollView}
         contentContainerStyle={styles.scrollContent}
       >
-        {Array.from({ length: totalPages }).map((_, pageIndex) => (
+        {pages.map((pageChannels, pageIndex) => (
           <View key={pageIndex} style={styles.page}>
-            {channels
-              .slice(pageIndex * CHANNELS_PER_PAGE, (pageIndex + 1) * CHANNELS_PER_PAGE)
-              .map((channel) => (
-                <ChannelCard key={channel['Nº']} channel={channel} onPress={onChannelPress} />
-              ))}
+            {pageChannels.map((channel) => (
+              <ChannelCard key={channel['Nº']} channel={channel} onPress={onChannelPress} />
+            ))}
           </View>
         ))}
       </ScrollView>

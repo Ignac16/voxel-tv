@@ -13,9 +13,8 @@ import { Spacing } from '@/constants/theme';
 
 interface CustomVideoPlayerProps {
   sourceUrl: string;
-  posterUrl?: string;
   onLoad?: () => void;
-  onError?: (error: any) => void;
+  onError?: (error: { message?: string }) => void;
   isLooping?: boolean;
   useNativeControls?: boolean;
   autoPlay?: boolean;
@@ -23,7 +22,6 @@ interface CustomVideoPlayerProps {
 
 export function CustomVideoPlayer({
   sourceUrl,
-  posterUrl,
   onLoad,
   onError,
   isLooping = false,
@@ -52,10 +50,16 @@ export function CustomVideoPlayer({
     if (autoPlay) {
       player.play();
     }
-    setIsLoading(false);
-    setIsError(false);
-    onLoad?.();
+    // No se quita el loading aquí: este callback corre al montar.
+    // El spinner se oculta cuando el status llega a readyToPlay (abajo).
   });
+
+  useEffect(() => {
+    // Reiniciar el estado al cambiar de canal.
+    setIsLoading(true);
+    setIsError(false);
+    setErrorMessage('');
+  }, [sourceUrl]);
 
   useEffect(() => {
     if (player) {
@@ -65,10 +69,16 @@ export function CustomVideoPlayer({
           setIsLoading(false);
           setIsError(true);
           setErrorMessage(
-            status.error.message || 
+            status.error.message ||
             'Unable to load video stream. Please check your connection.'
           );
           onError?.(status.error);
+        } else if (status.status === 'readyToPlay') {
+          setIsLoading(false);
+          setIsError(false);
+          onLoad?.();
+        } else if (status.status === 'loading') {
+          setIsLoading(true);
         }
       });
 
@@ -76,7 +86,7 @@ export function CustomVideoPlayer({
         subscription.remove();
       };
     }
-  }, [player, onError]);
+  }, [player, onError, onLoad]);
 
   // Web DASH fallback warning
   if (isWebDASHFallback) {
@@ -259,17 +269,5 @@ const styles = StyleSheet.create({
     fontSize: 12,
     textAlign: 'center',
     opacity: 0.8,
-  },
-  fullscreenButton: {
-    position: 'absolute',
-    top: Spacing.two,
-    right: Spacing.two,
-    backgroundColor: 'rgba(0, 0, 0, 0.5)',
-    padding: Spacing.two,
-    borderRadius: Spacing.one,
-  },
-  fullscreenButtonText: {
-    color: '#fff',
-    fontSize: 16,
   },
 });

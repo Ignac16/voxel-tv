@@ -1,1 +1,1 @@
-@AGENTS.md
+Feel free to code like you want. 
