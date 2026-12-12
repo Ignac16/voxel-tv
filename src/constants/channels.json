@@ -156,26 +156,22 @@
   {
     "Nº": 31,
     "NOMBRE": "Divinity",
-    "LOGO": "https://raw.githubusercontent.com/Ignac16/Iptv-spain-m3u-1416/refs/heads/main/assets/Logos_de_canales/Blanco/16_divinity.png",
-    "STREAM": "https://ignac16.github.io/voxel-tv-streams/dvnty.mpd"
+    "LOGO": "https://raw.githubusercontent.com/Ignac16/Iptv-spain-m3u-1416/refs/heads/main/assets/Logos_de_canales/Blanco/16_divinity.png"
   },
   {
     "Nº": 32,
     "NOMBRE": "Nova",
-    "LOGO": "https://raw.githubusercontent.com/Ignac16/Iptv-spain-m3u-1416/refs/heads/main/assets/Logos_de_canales/Blanco/12_nova.png",
-    "STREAM": "https://ignac16.github.io/voxel-tv-streams/nova.mpd"
+    "LOGO": "https://raw.githubusercontent.com/Ignac16/Iptv-spain-m3u-1416/refs/heads/main/assets/Logos_de_canales/Blanco/12_nova.png"
   },
   {
     "Nº": 33,
     "NOMBRE": "Neox",
-    "LOGO": "https://raw.githubusercontent.com/Ignac16/Iptv-spain-m3u-1416/refs/heads/main/assets/Logos_de_canales/Blanco/11_neox.png",
-    "STREAM": "https://ignac16.github.io/voxel-tv-streams/neox.mpd"
+    "LOGO": "https://raw.githubusercontent.com/Ignac16/Iptv-spain-m3u-1416/refs/heads/main/assets/Logos_de_canales/Blanco/11_neox.png"
   },
   {
     "Nº": 34,
     "NOMBRE": "MEGA",
-    "LOGO": "https://raw.githubusercontent.com/Ignac16/Iptv-spain-m3u-1416/refs/heads/main/assets/Logos_de_canales/Blanco/13_mega.png",
-    "STREAM": "https://ignac16.github.io/voxel-tv-streams/mega.mpd"
+    "LOGO": "https://raw.githubusercontent.com/Ignac16/Iptv-spain-m3u-1416/refs/heads/main/assets/Logos_de_canales/Blanco/13_mega.png"
   },
   {
     "Nº": 35,
@@ -289,9 +285,9 @@
   },
   {
     "Nº": 56,
-    "NOMBRE": "GOL",
+    "NOMBRE": "Replay",
     "LOGO": "https://raw.githubusercontent.com/Ignac16/Iptv-spain-m3u-1416/refs/heads/main/assets/Logos_de_canales/Blanco/61_gol.png",
-    "STREAM": "https://live2.eu-north-1b.cf.dmcdn.net/sec2(QruWcjsZ1efLOQX2iuijm20zykRoMnwlqIrf1Vosg0RjObgAkRLuMhrIcAnjeesh3EAUcd7-61JwwSbTxESUSZYAE6a3cQHu9YWEGs69K9vOybkTdHr3ofIUFMFjHXAm)/cloud/3/xa34sdg/d/live-720.m3u8#cell=lcf2-eu-north-1b"
+    "STREAM": "https://cdndirector.dailymotion.com/cdn/live/video/xa34sdg.m3u8?sec=79ivfJdr32rgFHix6gpszOqpU-6Az--DNx4DNDlqs4f3p5qRBo_pXnzR3NhGroKJxbBZR2n8ATGxFqCSOeqE6G-Eg5TBeil13w5QVTbf5Lg"
   },
   {
     "Nº": 57,
