@@ -1,4 +1,5 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
+import type { ScrollViewInstance } from 'react-native';
 import {
   Dimensions,
   Image,
@@ -54,7 +55,7 @@ interface ChannelListProps {
 }
 
 export function ChannelList({ channels, onChannelPress }: ChannelListProps) {
-  const scrollViewRef = useRef<ScrollView>(null);
+  const scrollViewRef = useRef<ScrollViewInstance>(null);
   const [currentIndex, setCurrentIndex] = useState(0);
 
   const totalPages = Math.ceil(channels.length / CHANNELS_PER_PAGE);
@@ -67,18 +68,27 @@ export function ChannelList({ channels, onChannelPress }: ChannelListProps) {
     [channels, totalPages],
   );
 
-  // Si el filtrado reduce las páginas, la página actual puede quedar fuera de rango.
+  // Derivar índice clamped durante render (sin setState en efecto).
+  const clampedIndex = Math.min(currentIndex, Math.max(totalPages - 1, 0));
+  const prevTotalPagesRef = useRef(totalPages);
+  const prevClampedRef = useRef(clampedIndex);
+
+  // Solo sincroniza el scroll cuando cambia el clamp (p. ej. por filtrado).
   useEffect(() => {
-    if (currentIndex > totalPages - 1) {
-      const clamped = Math.max(totalPages - 1, 0);
-      setCurrentIndex(clamped);
-      scrollViewRef.current?.scrollTo({ x: clamped * SCREEN_WIDTH, animated: false });
+    const totalPagesChanged = prevTotalPagesRef.current !== totalPages;
+    const clampedChanged = prevClampedRef.current !== clampedIndex;
+    prevTotalPagesRef.current = totalPages;
+    prevClampedRef.current = clampedIndex;
+    if (totalPagesChanged && clampedIndex !== currentIndex) {
+      scrollViewRef.current?.scrollTo({ x: clampedIndex * SCREEN_WIDTH, animated: false });
     }
-  }, [currentIndex, totalPages]);
+    // No dependemos de currentIndex a propósito: solo reaccionamos a cambios de filtrado.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [totalPages, clampedIndex]);
 
   const handleScrollLeft = () => {
-    if (currentIndex > 0) {
-      const newIndex = currentIndex - 1;
+    if (clampedIndex > 0) {
+      const newIndex = clampedIndex - 1;
       setCurrentIndex(newIndex);
       scrollViewRef.current?.scrollTo({
         x: newIndex * SCREEN_WIDTH,
@@ -88,8 +98,8 @@ export function ChannelList({ channels, onChannelPress }: ChannelListProps) {
   };
 
   const handleScrollRight = () => {
-    if (currentIndex < totalPages - 1) {
-      const newIndex = currentIndex + 1;
+    if (clampedIndex < totalPages - 1) {
+      const newIndex = clampedIndex + 1;
       setCurrentIndex(newIndex);
       scrollViewRef.current?.scrollTo({
         x: newIndex * SCREEN_WIDTH,
@@ -102,6 +112,7 @@ export function ChannelList({ channels, onChannelPress }: ChannelListProps) {
     const offsetX = event.nativeEvent.contentOffset.x;
     const newIndex = Math.round(offsetX / SCREEN_WIDTH);
     setCurrentIndex(newIndex);
+    // El clamp se aplica durante render, no aquí.
   };
 
   return (

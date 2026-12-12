@@ -1,5 +1,6 @@
 import { Image } from 'expo-image';
 import React, { useRef } from 'react';
+import type { ScrollViewInstance } from 'react-native';
 import {
   AppState,
   NativeScrollEvent,
@@ -34,7 +35,7 @@ const FEED: { title: string; image: number }[] = [
 export function FeedCarousel() {
   const theme = useTheme();
   const { width } = useWindowDimensions();
-  const scrollRef = useRef<ScrollView>(null);
+  const scrollRef = useRef<ScrollViewInstance>(null);
   const [index, setIndex] = React.useState(0);
   // Se pausa mientras el usuario desliza, y se reanuda al soltar.
   const [paused, setPaused] = React.useState(false);

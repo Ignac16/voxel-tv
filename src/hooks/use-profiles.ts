@@ -27,7 +27,11 @@ export function useProfiles() {
           const parsed = JSON.parse(savedProfiles) as Profile[];
           if (Array.isArray(parsed) && parsed.length > 0) setProfiles(parsed);
         }
-        if (savedSelected !== null) setSelectedProfileId(savedSelected);
+        const chosen =
+          savedSelected !== null && (savedProfiles === null || (JSON.parse(savedProfiles) as Profile[]).some((p) => p.id === savedSelected))
+            ? savedSelected
+            : null;
+        if (chosen !== null) setSelectedProfileId(chosen);
       } catch (error) {
         console.error('Error loading profiles:', error);
       } finally {
@@ -54,15 +58,12 @@ export function useProfiles() {
     );
   }, [selectedProfileId]);
 
-  // Si el perfil seleccionado ya no existe, selecciona el primero
-  useEffect(() => {
-    if (selectedProfileId && !profiles.some((p) => p.id === selectedProfileId)) {
-      setSelectedProfileId(profiles[0]?.id ?? null);
-    }
-    if (!selectedProfileId && profiles.length > 0) {
-      setSelectedProfileId(profiles[0].id);
-    }
-  }, [profiles, selectedProfileId]);
+  // Si el perfil seleccionado ya no existe, selecciona el primero.
+  // Derivado durante render en lugar de setState en efecto.
+  const effectiveSelectedProfileId =
+    selectedProfileId && profiles.some((p) => p.id === selectedProfileId)
+      ? selectedProfileId
+      : (profiles[0]?.id ?? null);
 
   const createProfile = useCallback(() => {
     const newId = Date.now().toString();
@@ -96,11 +97,11 @@ export function useProfiles() {
     setProfiles((prev) => prev.map((p) => (p.id === profileId ? { ...p, imageIndex } : p)));
   }, []);
 
-  const selectedProfile = profiles.find((p) => p.id === selectedProfileId) ?? null;
+  const selectedProfile = profiles.find((p) => p.id === effectiveSelectedProfileId) ?? null;
 
   return {
     profiles,
-    selectedProfileId,
+    selectedProfileId: effectiveSelectedProfileId,
     selectedProfile,
     setSelectedProfileId,
     createProfile,

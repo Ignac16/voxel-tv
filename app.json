@@ -8,10 +8,7 @@
     "scheme": "voxeltv",
     "userInterfaceStyle": "automatic",
     "ios": {
-      "icon": "./assets/expo.icon",
-      "config": {
-        "allowsLocalNetworking": true
-      }
+      "icon": "./assets/expo.icon"
     },
     "android": {
       "adaptiveIcon": {
@@ -21,8 +18,7 @@
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
       "predictiveBackGestureEnabled": false,
-      "package": "com.voxelservices.voxeltv",
-      "usesCleartextTraffic": true
+      "package": "com.voxelservices.voxeltv"
     },
     "web": {
       "output": "static",

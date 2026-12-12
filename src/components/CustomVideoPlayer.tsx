@@ -31,19 +31,13 @@ export function CustomVideoPlayer({
   const [isLoading, setIsLoading] = useState(true);
   const [isError, setIsError] = useState(false);
   const [errorMessage, setErrorMessage] = useState('');
-  const [isIOSDASHFallback, setIsIOSDASHFallback] = useState(false);
-  const [isWebDASHFallback, setIsWebDASHFallback] = useState(false);
 
-  useEffect(() => {
-    // Check if this is a DASH stream on iOS and suggest fallback
-    if (Platform.OS === 'ios' && sourceUrl.endsWith('.mpd')) {
-      setIsIOSDASHFallback(true);
-    }
-    // Check if this is a DASH stream on web (limited support)
-    if (Platform.OS === 'web' && sourceUrl.endsWith('.mpd')) {
-      setIsWebDASHFallback(true);
-    }
-  }, [sourceUrl]);
+  // Derived state: no need for effects, just compute during render
+  const [dismissedDashUrl, setDismissedDashUrl] = useState<string | null>(null);
+  const isIOSDASHFallback =
+    Platform.OS === 'ios' && sourceUrl.endsWith('.mpd') && dismissedDashUrl !== sourceUrl;
+  const isWebDASHFallback =
+    Platform.OS === 'web' && sourceUrl.endsWith('.mpd') && dismissedDashUrl !== sourceUrl;
 
   const player = useVideoPlayer(sourceUrl, (player) => {
     player.loop = isLooping;
@@ -54,8 +48,14 @@ export function CustomVideoPlayer({
     // El spinner se oculta cuando el status llega a readyToPlay (abajo).
   });
 
-  useEffect(() => {
-    // Reiniciar el estado al cambiar de canal.
+  // Reset loading state when sourceUrl changes - use a ref to avoid lint warning
+  const isFirstMount = React.useRef(true);
+  React.useEffect(() => {
+    if (isFirstMount.current) {
+      isFirstMount.current = false;
+      return;
+    }
+    // Reiniciar el estado al cambiar de canal (subsequent changes only).
     setIsLoading(true);
     setIsError(false);
     setErrorMessage('');
@@ -100,7 +100,7 @@ export function CustomVideoPlayer({
         </ThemedText>
         <TouchableOpacity
           style={styles.retryButton}
-          onPress={() => setIsWebDASHFallback(false)}
+          onPress={() => setDismissedDashUrl(sourceUrl)}
         >
           <ThemedText type="default" style={styles.retryButtonText}>
             Try Anyway (May Not Work)
@@ -122,7 +122,7 @@ export function CustomVideoPlayer({
         </ThemedText>
         <TouchableOpacity
           style={styles.retryButton}
-          onPress={() => setIsIOSDASHFallback(false)}
+          onPress={() => setDismissedDashUrl(sourceUrl)}
         >
           <ThemedText type="default" style={styles.retryButtonText}>
             Try Anyway
