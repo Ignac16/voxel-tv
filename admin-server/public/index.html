@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel de Administración - Voxel TV</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="app-header">
+            <div class="header-content">
+                <div class="logo">
+                    <span class="logo-icon">📺</span>
+                    <h1>Panel de Administración</h1>
+                </div>
+                <div class="header-actions">
+                    <button id="addChannelBtn" class="btn btn-primary">+ Añadir Canal</button>
+                    <button id="refreshBtn" class="btn btn-ghost">Actualizar</button>
+                </div>
+            </div>
+        </header>
+
+        <section class="stats-grid" id="stats"></section>
+
+        <div class="toolbar">
+            <div class="search-box">
+                <span class="search-icon">🔍</span>
+                <input type="text" id="searchInput" placeholder="Buscar canales por nombre o número...">
+            </div>
+            <div class="filter-select">
+                <select id="filterSelect">
+                    <option value="all">Todos</option>
+                    <option value="with-stream">Con Stream</option>
+                    <option value="without-stream">Sin Stream</option>
+                    <option value="with-logo">Con Logo</option>
+                    <option value="without-logo">Sin Logo</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="table-container">
+            <table id="channelsTable">
+                <thead>
+                    <tr>
+                        <th>Nº</th>
+                        <th>Nombre</th>
+                        <th>Logo</th>
+                        <th>Stream</th>
+                        <th class="actions-col">Acciones</th>
+                    </tr>
+                </thead>
+                <tbody id="channelsTableBody"></tbody>
+            </table>
+            <div id="emptyState" class="empty-state" style="display:none;">
+                No hay canales que coincidan con los filtros.
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal para añadir/editar canal -->
+    <div id="channelModal" class="modal-overlay">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <h2 id="modalTitle">Añadir Canal</h2>
+            <form id="channelForm">
+                <input type="hidden" id="channelId">
+                <div class="form-group">
+                    <label for="channelName">Nombre:</label>
+                    <input type="text" id="channelName" placeholder="Nombre del canal" required>
+                </div>
+                <div class="form-group">
+                    <label for="channelLogo">URL del Logo:</label>
+                    <input type="url" id="channelLogo" placeholder="https://...">
+                </div>
+                <div class="form-group">
+                    <label for="channelStream">URL del Stream:</label>
+                    <input type="url" id="channelStream" placeholder="https://...m3u8">
+                </div>
+                <div class="form-actions">
+                    <button type="submit" class="btn btn-primary">Guardar</button>
+                    <button type="button" class="btn btn-ghost" id="cancelBtn">Cancelar</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

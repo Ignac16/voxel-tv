@@ -9,6 +9,14 @@
         "start"
       ],
       "port": 3000
+    },
+    {
+      "name": "admin",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "admin-server/server.js"
+      ],
+      "port": 3001
     }
   ]
 }
