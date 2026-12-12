@@ -1,4 +1,4 @@
-import { NativeTabs } from 'expo-router/unstable-native-tabs';
+import { NativeTabs } from 'expo-router/native-tabs';
 
 import { useTheme } from '@/hooks/use-theme';
 
@@ -15,7 +15,6 @@ export default function AppTabs() {
         <NativeTabs.Trigger.Icon
           src={require('@/assets/images/tabIcons/home.png')}
           renderingMode="template"
-          tintColor="#ffffff"
         />
       </NativeTabs.Trigger>
 
@@ -24,7 +23,6 @@ export default function AppTabs() {
         <NativeTabs.Trigger.Icon
           src={require('@/assets/images/tabIcons/explore.png')}
           renderingMode="template"
-          tintColor="#ffffff"
         />
       </NativeTabs.Trigger>
 
@@ -33,7 +31,6 @@ export default function AppTabs() {
         <NativeTabs.Trigger.Icon
           src={require('@/assets/images/tabIcons/media.png')}
           renderingMode="template"
-          tintColor="#ffffff"
         />
       </NativeTabs.Trigger>
     </NativeTabs>
