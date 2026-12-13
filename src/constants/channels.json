@@ -15,25 +15,25 @@
     "Nº": 3,
     "NOMBRE": "Antena3",
     "LOGO": "https://raw.githubusercontent.com/Ignac16/Iptv-spain-m3u-1416/refs/heads/main/assets/Logos_de_canales/Blanco/3_a3.png",
-    "STREAM": "https://ignac16.github.io/voxel-tv-streams/a3.mpd"
+    "STREAM": "https://gist.githubusercontent.com/Ignac16/b37193edced3f386418b0ea77b0ff9b4/raw/c0b33ad879427bb4f67893e7cb77f888caf6c0ef/a3.mpd"
   },
   {
     "Nº": 4,
     "NOMBRE": "Cuatro",
     "LOGO": "https://raw.githubusercontent.com/Ignac16/Iptv-spain-m3u-1416/refs/heads/main/assets/Logos_de_canales/Blanco/4_cuatro.png",
-    "STREAM": "https://ignac16.github.io/voxel-tv-streams/cuatro.mpd"
+    "STREAM": "https://gist.githubusercontent.com/Ignac16/b1bd32e554a8e4c2d52cd94822dee4ac/raw/e51b7407fc63a5398056707cecf5a5aacf237607/cuatro.mpd"
   },
   {
     "Nº": 5,
     "NOMBRE": "Telecinco",
     "LOGO": "https://raw.githubusercontent.com/Ignac16/Iptv-spain-m3u-1416/refs/heads/main/assets/Logos_de_canales/Blanco/5_t5.png",
-    "STREAM": "https://ignac16.github.io/voxel-tv-streams/t5.mpd"
+    "STREAM": "https://gist.githubusercontent.com/Ignac16/701ca18efa53b079e2472a7e7ed95301/raw/e5cdd091561df094341a1b984f6a157ffeec0076/t5.mpd"
   },
   {
     "Nº": 6,
     "NOMBRE": "LaSexta",
     "LOGO": "https://raw.githubusercontent.com/Ignac16/Iptv-spain-m3u-1416/refs/heads/main/assets/Logos_de_canales/Blanco/6_l6.png",
-    "STREAM": "https://ignac16.github.io/voxel-tv-streams/la6.mpd"
+    "STREAM": "https://gist.githubusercontent.com/Ignac16/94f10823024f621dd558b58f5c35df7f/raw/4ef8d5e1abd5996c41e736f22c61dbc9088598a2/la6.mpd"
   },
   {
     "Nº": 7,
@@ -156,22 +156,26 @@
   {
     "Nº": 31,
     "NOMBRE": "Divinity",
-    "LOGO": "https://raw.githubusercontent.com/Ignac16/Iptv-spain-m3u-1416/refs/heads/main/assets/Logos_de_canales/Blanco/16_divinity.png"
+    "LOGO": "https://raw.githubusercontent.com/Ignac16/Iptv-spain-m3u-1416/refs/heads/main/assets/Logos_de_canales/Blanco/16_divinity.png",
+    "STREAM": "https://gist.githubusercontent.com/Ignac16/5bc914f4ff5119d16355e7026b8086c8/raw/8d8c860f816374b48b4081039c20f78f0cc98928/dvnty.mpd"
   },
   {
     "Nº": 32,
     "NOMBRE": "Nova",
-    "LOGO": "https://raw.githubusercontent.com/Ignac16/Iptv-spain-m3u-1416/refs/heads/main/assets/Logos_de_canales/Blanco/12_nova.png"
+    "LOGO": "https://raw.githubusercontent.com/Ignac16/Iptv-spain-m3u-1416/refs/heads/main/assets/Logos_de_canales/Blanco/12_nova.png",
+    "STREAM": "https://gist.githubusercontent.com/Ignac16/e6f7559ecc75f0de36d3fe5be843cf1d/raw/2f15d1c04cf11b361f57c085ef7c26d9d706c3bb/nova.mpd"
   },
   {
     "Nº": 33,
     "NOMBRE": "Neox",
-    "LOGO": "https://raw.githubusercontent.com/Ignac16/Iptv-spain-m3u-1416/refs/heads/main/assets/Logos_de_canales/Blanco/11_neox.png"
+    "LOGO": "https://raw.githubusercontent.com/Ignac16/Iptv-spain-m3u-1416/refs/heads/main/assets/Logos_de_canales/Blanco/11_neox.png",
+    "STREAM": "https://gist.githubusercontent.com/Ignac16/176c39978c382e9f0ad6d3faf6971484/raw/8a7c942e3203229b52e280fa47ffe35890099a23/neox.mpd"
   },
   {
     "Nº": 34,
     "NOMBRE": "MEGA",
-    "LOGO": "https://raw.githubusercontent.com/Ignac16/Iptv-spain-m3u-1416/refs/heads/main/assets/Logos_de_canales/Blanco/13_mega.png"
+    "LOGO": "https://raw.githubusercontent.com/Ignac16/Iptv-spain-m3u-1416/refs/heads/main/assets/Logos_de_canales/Blanco/13_mega.png",
+    "STREAM": "https://gist.githubusercontent.com/Ignac16/ff58bffc0b9fd396cd450f82578e9024/raw/04f74676442f8a540ff006fe1210687d3e8b1533/mega.mpd"
   },
   {
     "Nº": 35,
@@ -183,25 +187,25 @@
     "Nº": 36,
     "NOMBRE": "Energy",
     "LOGO": "https://raw.githubusercontent.com/Ignac16/Iptv-spain-m3u-1416/refs/heads/main/assets/Logos_de_canales/Blanco/17_energy.png",
-    "STREAM": "https://ignac16.github.io/voxel-tv-streams/energy.mpd"
+    "STREAM": "https://gist.githubusercontent.com/Ignac16/ab09ad57ddedaa796edf20748bfa46f5/raw/fba227e37b647bfa4f48c99855b8852828c516d8/energy.mpd"
   },
   {
     "Nº": 37,
     "NOMBRE": "FDF",
     "LOGO": "https://raw.githubusercontent.com/Ignac16/Iptv-spain-m3u-1416/refs/heads/main/assets/Logos_de_canales/Blanco/15_fdf.png",
-    "STREAM": "https://ignac16.github.io/voxel-tv-streams/fdf.mpd"
+    "STREAM": "https://gist.githubusercontent.com/Ignac16/85211911824e607df4d9c58fbf6d507d/raw/5866de5496c161be7584010ae8ddab0c5a44ce7a/fdf.mpd"
   },
   {
     "Nº": 38,
     "NOMBRE": "A3Series",
     "LOGO": "https://raw.githubusercontent.com/Ignac16/Iptv-spain-m3u-1416/refs/heads/main/assets/Logos_de_canales/Blanco/14_a3s.png",
-    "STREAM": "https://ignac16.github.io/voxel-tv-streams/a3s.mpd"
+    "STREAM": "https://gist.githubusercontent.com/Ignac16/a3e935798e50f2c7e30c34d535629df5/raw/a7a16f46bea9eb29d27132b9c593230e6fa434d0/a3s.mpd"
   },
   {
     "Nº": 39,
     "NOMBRE": "BeMad",
     "LOGO": "https://raw.githubusercontent.com/Ignac16/Iptv-spain-m3u-1416/refs/heads/main/assets/Logos_de_canales/Blanco/27_bm.png",
-    "STREAM": "https://ignac16.github.io/voxel-tv-streams/bmad.mpd"
+    "STREAM": "https://gist.githubusercontent.com/Ignac16/b1231b2c111f76a3e56bb6892ef8b0e6/raw/258ac6525621d7b078065977436d06964fafed92/bmad.mpd"
   },
   {
     "Nº": 40,
@@ -370,7 +374,7 @@
     "Nº": 74,
     "NOMBRE": "Boing",
     "LOGO": "https://raw.githubusercontent.com/Ignac16/Iptv-spain-m3u-1416/refs/heads/main/assets/Logos_de_canales/Blanco/22_boing.png",
-    "STREAM": "https://ignac16.github.io/voxel-tv-streams/boing.mpd"
+    "STREAM": "https://gist.githubusercontent.com/Ignac16/dd0f2b655fae934fd1be148f07689361/raw/11a8431a86f05b9d79a94bbbade1fab7e903e643/boing.mpd"
   },
   {
     "Nº": 75,
