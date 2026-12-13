@@ -1,6 +1,7 @@
 let channels = [];
 let filteredChannels = [];
 let isModalOpen = false;
+let dragIndex = null;
 
 document.addEventListener('DOMContentLoaded', () => {
     loadChannels();
@@ -79,6 +80,7 @@ function renderChannels() {
                 </div>
             </td>
         `;
+        row.setAttribute('draggable', 'true');
         tbody.appendChild(row);
     });
 }
@@ -89,7 +91,73 @@ function escapeHtml(text) {
     return div.innerHTML;
 }
 
+function persistReorder(list) {
+    fetch('/api/channels/reorder', {
+        method: 'PUT',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(list)
+    }).catch(err => console.error('Error reordering channels:', err));
+}
+
+function clearDragState() {
+    if (dragIndex !== null) {
+        dragIndex = null;
+    }
+}
+
 function setupEventListeners() {
+    const tableBody = document.getElementById('channelsTableBody');
+
+    tableBody.addEventListener('dragstart', (e) => {
+        const row = e.target.closest('tr');
+        if (!row || !row.hasAttribute('draggable')) return;
+        dragIndex = Array.from(tableBody.rows).indexOf(row);
+        row.classList.add('dragging');
+        e.dataTransfer.effectAllowed = 'move';
+        e.dataTransfer.setData('text/plain', 'drag-channel');
+    });
+
+    tableBody.addEventListener('dragover', (e) => {
+        if (dragIndex === null) return;
+        e.preventDefault();
+        e.dataTransfer.dropEffect = 'move';
+        const row = e.target.closest('tr');
+        Array.from(tableBody.rows).forEach(r => r.classList.remove('drag-over'));
+        if (row) row.classList.add('drag-over');
+    });
+
+    tableBody.addEventListener('dragleave', (e) => {
+        const row = e.target.closest('tr');
+        if (row) row.classList.remove('drag-over');
+    });
+
+    tableBody.addEventListener('drop', (e) => {
+        e.preventDefault();
+        const row = e.target.closest('tr');
+        if (dragIndex === null || !row) return;
+        const rows = Array.from(tableBody.rows);
+        const targetIndex = rows.indexOf(row);
+        if (targetIndex === -1 || targetIndex === dragIndex) { clearDragState(); return; }
+        const rect = row.getBoundingClientRect();
+        const beforeTarget = e.clientY < rect.top + rect.height / 2;
+        const list = channels.slice();
+        const dragged = filteredChannels[dragIndex];
+        const target = filteredChannels[targetIndex];
+        const draggedIndex = list.findIndex(c => c === dragged);
+        const targetIndexInList = list.findIndex(c => c === target);
+        if (draggedIndex === -1 || targetIndexInList === -1) { clearDragState(); return; }
+        list.splice(draggedIndex, 1);
+        const insertAt = beforeTarget ? targetIndexInList : targetIndexInList + 1;
+        list.splice(insertAt, 0, dragged);
+        persistReorder(list);
+        loadChannels();
+        clearDragState();
+    });
+
+    tableBody.addEventListener('dragend', () => {
+        clearDragState();
+    });
+
     document.getElementById('addChannelBtn').addEventListener('click', () => {
         showModal('Añadir Canal');
     });
@@ -224,6 +292,8 @@ async function handleFormSubmit(e) {
 
         if (response.ok) {
             hideModal();
+            document.getElementById('channelId').value = '';
+            document.getElementById('channelForm').reset();
             loadChannels();
             loadStats();
         } else {

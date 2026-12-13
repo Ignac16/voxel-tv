@@ -437,3 +437,17 @@ tbody tr:hover {
         width: 100%;
     }
 }
+
+/* Drag and drop rows */
+tr.dragging {
+    opacity: 0.5;
+}
+
+tr.drag-over {
+    outline: 2px solid var(--accent, #4a9eff);
+    outline-offset: -2px;
+}
+
+tbody tr[draggable="true"] {
+    cursor: grab;
+}

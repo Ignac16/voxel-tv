@@ -57,15 +57,32 @@ app.get('/api/channels/:id', (req, res) => {
 
 app.post('/api/channels', (req, res) => {
   const channels = loadChannels();
+  const maxNo = channels.length > 0 ? Math.max(...channels.map(c => c.Nº || 0)) : 0;
   const newChannel = {
-    Nº: channels.length + 1,
-    ...req.body
+    ...req.body,
+    Nº: maxNo + 1
   };
   channels.push(newChannel);
   if (saveChannels(channels)) {
     res.status(201).json(newChannel);
   } else {
     res.status(500).json({ error: 'Failed to save channel' });
+  }
+});
+
+app.put('/api/channels/reorder', (req, res) => {
+  const newChannels = req.body;
+  if (!Array.isArray(newChannels)) {
+    return res.status(400).json({ error: 'Invalid data format' });
+  }
+  const updatedChannels = newChannels.map((c, index) => ({
+    ...c,
+    Nº: index + 1
+  }));
+  if (saveChannels(updatedChannels)) {
+    res.json({ message: 'Channels reordered successfully', channels: updatedChannels });
+  } else {
+    res.status(500).json({ error: 'Failed to save reordered channels' });
   }
 });
 
@@ -97,17 +114,6 @@ app.delete('/api/channels/:id', (req, res) => {
   } else {
     res.status(404).json({ error: 'Channel not found' });
   }
-});
-
-app.get('/api/channels/stats', (req, res) => {
-  const channels = loadChannels();
-  const stats = {
-    total: channels.length,
-    withStream: channels.filter(c => c.STREAM).length,
-    withLogo: channels.filter(c => c.LOGO).length,
-    withName: channels.filter(c => c.NOMBRE).length
-  };
-  res.json(stats);
 });
 
 app.listen(PORT, () => {

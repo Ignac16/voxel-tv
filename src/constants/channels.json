@@ -113,7 +113,8 @@
   {
     "Nº": 22,
     "NOMBRE": "BBC Top Gear",
-    "STREAM": "https://jmp2.uk/stvp-ES2700002YP "
+    "STREAM": "https://amg00793-amg00793c50-samsung-es-6971.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-topgearspain-samsunges/playlist.m3u8",
+    "LOGO": "https://raw.githubusercontent.com/Ignac16/Iptv-spain-m3u-1416/refs/heads/main/assets/Logos_de_canales/Blanco/83_bbctg.png"
   },
   {
     "Nº": 23,
@@ -237,97 +238,99 @@
   },
   {
     "Nº": 45,
-    "NOMBRE": "LaLiga por M+"
+    "NOMBRE": "Acción+",
+    "LOGO": "https://raw.githubusercontent.com/Ignac16/Iptv-spain-m3u-1416/refs/heads/main/assets/Logos_de_canales/Blanco/84_accp.png",
+    "STREAM": "https://accionplus-tivify.ssai.tcscdn.net/master.m3u8"
   },
   {
     "Nº": 46,
+    "NOMBRE": "LaLiga por M+"
+  },
+  {
+    "Nº": 47,
     "NOMBRE": "Liga de Campeones por M+",
     "STREAM": "https://7nyaler.streamhostingcdn.top/stream/36/index.m3u8 "
   },
   {
-    "Nº": 47,
+    "Nº": 48,
     "NOMBRE": "Deportes por M+",
     "STREAM": "https://7nyaler.streamhostingcdn.top/stream/18/index.m3u8 "
   },
   {
-    "Nº": 48,
+    "Nº": 49,
     "NOMBRE": "Fifa+",
     "STREAM": "https://jmp2.uk/stvp-ESBC2700009B4 "
   },
   {
-    "Nº": 49,
+    "Nº": 50,
     "NOMBRE": "LaLiga HYPERMOTION",
     "STREAM": "https://7nyaler.streamhostingcdn.top/stream/35/index.m3u8 "
   },
   {
-    "Nº": 50,
+    "Nº": 51,
     "NOMBRE": "DAZN 1",
     "STREAM": "https://7nyaler.streamhostingcdn.top/stream/24/index.m3u8 "
   },
   {
-    "Nº": 51,
+    "Nº": 52,
     "NOMBRE": "DAZN 2",
     "STREAM": "https://7nyaler.streamhostingcdn.top/stream/22/index.m3u8 "
   },
   {
-    "Nº": 52,
+    "Nº": 53,
     "NOMBRE": "Eurosport 1"
   },
   {
-    "Nº": 53,
+    "Nº": 54,
     "NOMBRE": "Eurosport 2"
   },
   {
-    "Nº": 54,
+    "Nº": 55,
     "NOMBRE": "DAZN MotoGP"
   },
   {
-    "Nº": 55,
+    "Nº": 56,
     "NOMBRE": "Tennis Channel",
     "LOGO": "https://raw.githubusercontent.com/Ignac16/Iptv-spain-m3u-1416/refs/heads/main/assets/Logos_de_canales/Blanco/71_tc.png",
     "STREAM": "https://tennischannel-tivify.ssai.tcscdn.net/playlist_3.m3u8"
   },
   {
-    "Nº": 56,
+    "Nº": 57,
     "NOMBRE": "Replay",
     "LOGO": "https://raw.githubusercontent.com/Ignac16/Iptv-spain-m3u-1416/refs/heads/main/assets/Logos_de_canales/Blanco/61_gol.png",
     "STREAM": "https://cdndirector.dailymotion.com/cdn/live/video/xa34sdg.m3u8?sec=79ivfJdr32rgFHix6gpszOqpU-6Az--DNx4DNDlqs4f3p5qRBo_pXnzR3NhGroKJxbBZR2n8ATGxFqCSOeqE6G-Eg5TBeil13w5QVTbf5Lg"
   },
   {
-    "Nº": 57,
+    "Nº": 58,
     "NOMBRE": "Caza y Pesca"
   },
   {
-    "Nº": 58,
+    "Nº": 59,
     "NOMBRE": "Iberalia TV"
   },
   {
-    "Nº": 59,
+    "Nº": 60,
     "NOMBRE": "Real Madrid TV",
     "STREAM": "https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8 "
   },
   {
-    "Nº": 60,
+    "Nº": 61,
     "NOMBRE": "Top Barça",
     "STREAM": "https://amg17560-fcb-amg17560c2-samsung-es-9803.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg17560-fcbarcelona-topbarcaspanish-samsunges/playlist.m3u8 "
   },
   {
-    "Nº": 61,
+    "Nº": 62,
     "NOMBRE": "Horse TV",
     "STREAM": "https://tsw.streamingwebtv24.it:1936/inteccdn5/inteccdn5/playlist.m3u8 "
   },
   {
-    "Nº": 62,
+    "Nº": 63,
     "NOMBRE": "Nautical Channel",
     "STREAM": "https://tsw.streamingwebtv24.it:1936/inteccdn2/inteccdn2/playlist.m3u8 "
   },
   {
-    "Nº": 63,
-    "NOMBRE": "Garage TV"
-  },
-  {
     "Nº": 64,
-    "NOMBRE": "UBEAT"
+    "NOMBRE": "Garage TV"
   },
   {
     "Nº": 65,
