@@ -65,7 +65,7 @@ export function ProfileListModal({
             <Text style={styles.actionButtonText}>+ Crear Perfil</Text>
           </TouchableOpacity>
           <TouchableOpacity style={styles.actionButton} onPress={onShowEditProfiles}>
-            <Text style={styles.actionButtonText}>✏️ Editar Perfiles</Text>
+            <Text style={styles.actionButtonText}>✎ Editar Perfiles</Text>
           </TouchableOpacity>
         </View>
       </ScrollView>
