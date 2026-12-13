@@ -114,9 +114,6 @@ export default function HomeScreen() {
 
           <ThemedView style={styles.heroSection}>
             <AnimatedIcon />
-            <ThemedText type="title" style={styles.title}>
-              Welcome to&nbsp;Voxel TV
-            </ThemedText>
           </ThemedView>
 
           <ChannelSearchBar value={searchQuery} onChangeText={setSearchQuery} />
@@ -220,7 +217,6 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     paddingVertical: Spacing.four,
     paddingHorizontal: Spacing.four,
-    gap: Spacing.four,
   },
   feedSection: {
     paddingTop: Spacing.four,
