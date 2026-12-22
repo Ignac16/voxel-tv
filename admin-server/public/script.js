@@ -2,6 +2,8 @@ let channels = [];
 let filteredChannels = [];
 let isModalOpen = false;
 let dragIndex = null;
+let streamActive = false;
+let altStreams = [];
 
 document.addEventListener('DOMContentLoaded', () => {
     loadChannels();
@@ -172,6 +174,38 @@ function setupEventListeners() {
 
     document.getElementById('channelForm').addEventListener('submit', handleFormSubmit);
 
+    document.getElementById('channelLogo').addEventListener('input', updateLogoPreview);
+
+    document.getElementById('streamToggle').addEventListener('click', () => {
+        streamActive = !streamActive;
+        const icon = document.getElementById('streamToggleIcon');
+        const text = document.getElementById('streamToggleText');
+        if (streamActive) {
+            icon.textContent = '🟢';
+            text.textContent = 'Stream: Activo';
+        } else {
+            icon.textContent = '🔴';
+            text.textContent = 'Stream: Inactivo';
+        }
+    });
+
+    document.getElementById('addAltStreamBtn').addEventListener('click', () => {
+        const input = document.createElement('input');
+        input.type = 'url';
+        input.placeholder = 'URL del stream alternativo';
+        input.className = 'alt-stream-input';
+        input.style.width = '100%';
+        input.style.padding = '10px 15px';
+        input.style.background = 'var(--surface-light)';
+        input.style.border = '1px solid var(--border)';
+        input.style.borderRadius = '8px';
+        input.style.color = 'var(--text)';
+        input.style.fontSize = '1rem';
+        input.style.marginBottom = '8px';
+        document.getElementById('altStreamsContainer').appendChild(input);
+        altStreams.push(input);
+    });
+
     const modal = document.getElementById('channelModal');
     document.querySelector('.modal-close').addEventListener('click', hideModal);
     document.getElementById('cancelBtn').addEventListener('click', hideModal);
@@ -229,6 +263,42 @@ async function editChannel(id) {
         document.getElementById('channelLogo').value = channel.LOGO || '';
         document.getElementById('channelStream').value = channel.STREAM || '';
 
+        streamActive = !!channel.STREAM_ACTIVE;
+        const icon = document.getElementById('streamToggleIcon');
+        const text = document.getElementById('streamToggleText');
+        if (streamActive) {
+            icon.textContent = '🟢';
+            text.textContent = 'Stream: Activo';
+        } else {
+            icon.textContent = '🔴';
+            text.textContent = 'Stream: Inactivo';
+        }
+
+        altStreams = [];
+        const container = document.getElementById('altStreamsContainer');
+        container.innerHTML = '';
+        (channel.ALT_STREAMS || []).forEach(url => {
+            const input = document.createElement('input');
+            input.type = 'url';
+            input.placeholder = 'URL del stream alternativo';
+            input.className = 'alt-stream-input';
+            input.style.width = '100%';
+            input.style.padding = '10px 15px';
+            input.style.background = 'var(--surface-light)';
+            input.style.border = '1px solid var(--border)';
+            input.style.borderRadius = '8px';
+            input.style.color = 'var(--text)';
+            input.style.fontSize = '1rem';
+            input.style.marginBottom = '8px';
+            input.value = url;
+            container.appendChild(input);
+            altStreams.push(input);
+        });
+
+        document.getElementById('logoPreview').src = channel.LOGO || '';
+        const preview = document.getElementById('logoPreview');
+        preview.style.display = channel.LOGO ? 'block' : 'none';
+
         showModal('Editar Canal');
     } catch (error) {
         console.error('Error editing channel:', error);
@@ -262,6 +332,30 @@ function showModal(title) {
 
 function hideModal() {
     document.getElementById('channelModal').classList.remove('active');
+    streamActive = false;
+    const icon = document.getElementById('streamToggleIcon');
+    const text = document.getElementById('streamToggleText');
+    if (icon) {
+        icon.textContent = '🔴';
+        text.textContent = 'Stream: Inactivo';
+    }
+    document.getElementById('logoPreview').src = '';
+    document.getElementById('logoPreview').style.display = 'none';
+    altStreams = [];
+    const container = document.getElementById('altStreamsContainer');
+    if (container) container.innerHTML = '';
+}
+
+function updateLogoPreview() {
+    const logoInput = document.getElementById('channelLogo').value;
+    const preview = document.getElementById('logoPreview');
+    if (logoInput) {
+        preview.src = logoInput;
+        preview.style.display = 'block';
+    } else {
+        preview.src = '';
+        preview.style.display = 'none';
+    }
 }
 
 async function handleFormSubmit(e) {
@@ -271,7 +365,9 @@ async function handleFormSubmit(e) {
     const channelData = {
         NOMBRE: document.getElementById('channelName').value,
         LOGO: document.getElementById('channelLogo').value,
-        STREAM: document.getElementById('channelStream').value
+        STREAM: document.getElementById('channelStream').value,
+        STREAM_ACTIVE: streamActive,
+        ALT_STREAMS: altStreams.map(input => input.value).filter(Boolean)
     };
 
     try {
