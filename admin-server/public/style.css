@@ -395,13 +395,24 @@ tbody tr:hover {
     font-size: 0.9rem;
 }
 
+.logo-row {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.logo-row #channelLogo {
+    flex: 1;
+}
+
 .logo-preview {
-    margin-top: 10px;
-    max-width: 150px;
-    max-height: 100px;
+    width: 44px;
+    height: 44px;
+    object-fit: contain;
     border-radius: 8px;
     border: 1px solid var(--border);
     background: var(--surface-light);
+    flex-shrink: 0;
 }
 
 .stream-controls {
