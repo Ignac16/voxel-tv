@@ -214,11 +214,11 @@ const styles = StyleSheet.create({
   heroSection: {
     alignItems: 'center',
     justifyContent: 'center',
-    paddingVertical: Spacing.four,
+    paddingVertical: Spacing.two,
     paddingHorizontal: Spacing.four,
   },
   feedSection: {
-    paddingTop: Spacing.four,
+    paddingTop: Spacing.two,
     paddingHorizontal: Spacing.four,
   },
   title: {
