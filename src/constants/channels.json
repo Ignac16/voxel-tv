@@ -3,37 +3,49 @@
     "Nº": 1,
     "NOMBRE": "La 1",
     "LOGO": "https://raw.githubusercontent.com/Ignac16/Iptv-spain-m3u-1416/refs/heads/main/assets/Logos_de_canales/Blanco/1_la1.png",
-    "STREAM": "https://rtvelivestream.rtve.es/rtvesec/la1/la1_main_dvr.m3u8"
+    "STREAM": "https://rtvelivestream.rtve.es/rtvesec/la1/la1_main_dvr.m3u8",
+    "STREAM_ACTIVE": true,
+    "ALT_STREAMS": []
   },
   {
     "Nº": 2,
     "NOMBRE": "La 2",
     "LOGO": "https://raw.githubusercontent.com/Ignac16/Iptv-spain-m3u-1416/refs/heads/main/assets/Logos_de_canales/Blanco/2_la2.png",
-    "STREAM": "https://rtvelivestream.rtve.es/rtvesec/la2/la2_main_dvr.m3u8 "
+    "STREAM": "https://rtvelivestream.rtve.es/rtvesec/la2/la2_main_dvr.m3u8",
+    "STREAM_ACTIVE": true,
+    "ALT_STREAMS": []
   },
   {
     "Nº": 3,
     "NOMBRE": "Antena3",
     "LOGO": "https://raw.githubusercontent.com/Ignac16/Iptv-spain-m3u-1416/refs/heads/main/assets/Logos_de_canales/Blanco/3_a3.png",
-    "STREAM": "https://gist.githubusercontent.com/Ignac16/b37193edced3f386418b0ea77b0ff9b4/raw/c0b33ad879427bb4f67893e7cb77f888caf6c0ef/a3.mpd"
+    "STREAM": "https://gist.githubusercontent.com/Ignac16/b37193edced3f386418b0ea77b0ff9b4/raw/c0b33ad879427bb4f67893e7cb77f888caf6c0ef/a3.mpd",
+    "STREAM_ACTIVE": true,
+    "ALT_STREAMS": []
   },
   {
     "Nº": 4,
     "NOMBRE": "Cuatro",
     "LOGO": "https://raw.githubusercontent.com/Ignac16/Iptv-spain-m3u-1416/refs/heads/main/assets/Logos_de_canales/Blanco/4_cuatro.png",
-    "STREAM": "https://gist.githubusercontent.com/Ignac16/b1bd32e554a8e4c2d52cd94822dee4ac/raw/e51b7407fc63a5398056707cecf5a5aacf237607/cuatro.mpd"
+    "STREAM": "https://gist.githubusercontent.com/Ignac16/b1bd32e554a8e4c2d52cd94822dee4ac/raw/e51b7407fc63a5398056707cecf5a5aacf237607/cuatro.mpd",
+    "STREAM_ACTIVE": true,
+    "ALT_STREAMS": []
   },
   {
     "Nº": 5,
     "NOMBRE": "Telecinco",
     "LOGO": "https://raw.githubusercontent.com/Ignac16/Iptv-spain-m3u-1416/refs/heads/main/assets/Logos_de_canales/Blanco/5_t5.png",
-    "STREAM": "https://gist.githubusercontent.com/Ignac16/701ca18efa53b079e2472a7e7ed95301/raw/e5cdd091561df094341a1b984f6a157ffeec0076/t5.mpd"
+    "STREAM": "https://gist.githubusercontent.com/Ignac16/701ca18efa53b079e2472a7e7ed95301/raw/e5cdd091561df094341a1b984f6a157ffeec0076/t5.mpd",
+    "STREAM_ACTIVE": true,
+    "ALT_STREAMS": []
   },
   {
     "Nº": 6,
     "NOMBRE": "LaSexta",
     "LOGO": "https://raw.githubusercontent.com/Ignac16/Iptv-spain-m3u-1416/refs/heads/main/assets/Logos_de_canales/Blanco/6_l6.png",
-    "STREAM": "https://gist.githubusercontent.com/Ignac16/94f10823024f621dd558b58f5c35df7f/raw/4ef8d5e1abd5996c41e736f22c61dbc9088598a2/la6.mpd"
+    "STREAM": "https://gist.githubusercontent.com/Ignac16/94f10823024f621dd558b58f5c35df7f/raw/4ef8d5e1abd5996c41e736f22c61dbc9088598a2/la6.mpd",
+    "STREAM_ACTIVE": true,
+    "ALT_STREAMS": []
   },
   {
     "Nº": 7,
@@ -44,19 +56,25 @@
     "Nº": 8,
     "NOMBRE": "ÀPunt",
     "LOGO": "https://raw.githubusercontent.com/Ignac16/Iptv-spain-m3u-1416/refs/heads/main/assets/Logos_de_canales/Blanco/60_apunt.png",
-    "STREAM": "https://fastly.live.brightcove.com/1846756479408303045/eu-central-1/6057955885001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiZWFxNWh4LmVncmVzcy53YzQ3bTEiLCJhY2NvdW50X2lkIjoiNjA1Nzk1NTg4NTAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU3OTU1ODg1MDAxIl0sImp0aSI6IjE4NDY3NTY0Nzk0MDgzMDMwNDUifQ.o6wb_VA-TVxl3ERgr7FKLlaTjY7smErmsf73QAydySE/playlist-hls-dvr.m3u8"
+    "STREAM": "https://fastly.live.brightcove.com/1846756479408303045/eu-central-1/6057955885001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiZWFxNWh4LmVncmVzcy53YzQ3bTEiLCJhY2NvdW50X2lkIjoiNjA1Nzk1NTg4NTAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU3OTU1ODg1MDAxIl0sImp0aSI6IjE4NDY3NTY0Nzk0MDgzMDMwNDUifQ.o6wb_VA-TVxl3ERgr7FKLlaTjY7smErmsf73QAydySE/playlist-hls-dvr.m3u8",
+    "STREAM_ACTIVE": true,
+    "ALT_STREAMS": []
   },
   {
     "Nº": 9,
     "NOMBRE": "La 8 Mediterráneo",
     "LOGO": "https://raw.githubusercontent.com/Ignac16/Iptv-spain-m3u-1416/refs/heads/main/assets/Logos_de_canales/Blanco/45_l8m.png",
-    "STREAM": "https://newscript.gestec-video.com/hls/8TVEVENTOS.m3u8 "
+    "STREAM": "https://newscript.gestec-video.com/hls/8TVEVENTOS.m3u8",
+    "STREAM_ACTIVE": true,
+    "ALT_STREAMS": []
   },
   {
     "Nº": 10,
     "NOMBRE": "Canal Hollywood",
     "LOGO": "https://raw.githubusercontent.com/Ignac16/Iptv-spain-m3u-1416/refs/heads/main/assets/Logos_de_canales/Blanco/63_ch.png",
-    "STREAM": "http://edge02.cdn.omxx.net/live/ru/ru/unit/hollywood_hd/index.m3u8"
+    "STREAM": "http://edge02.cdn.omxx.net/live/ru/ru/unit/hollywood_hd/index.m3u8",
+    "STREAM_ACTIVE": true,
+    "ALT_STREAMS": []
   },
   {
     "Nº": 11,
@@ -65,203 +83,205 @@
   },
   {
     "Nº": 12,
-    "NOMBRE": "Dark",
-    "LOGO": "https://raw.githubusercontent.com/Ignac16/Iptv-spain-m3u-1416/refs/heads/main/assets/Logos_de_canales/Blanco/65_dark.png",
-    "STREAM": "http://edge02.cdn.omxx.net/live/es/es/unit/dark/index.m3u8"
+    "NOMBRE": "Copa del Rey"
   },
   {
     "Nº": 13,
+    "NOMBRE": "Dark",
+    "LOGO": "https://raw.githubusercontent.com/Ignac16/Iptv-spain-m3u-1416/refs/heads/main/assets/Logos_de_canales/Blanco/65_dark.png",
+    "STREAM": "http://edge02.cdn.omxx.net/live/es/es/unit/dark/index.m3u8",
+    "STREAM_ACTIVE": true,
+    "ALT_STREAMS": []
+  },
+  {
+    "Nº": 14,
     "NOMBRE": "Somos",
     "LOGO": "https://raw.githubusercontent.com/Ignac16/Iptv-spain-m3u-1416/refs/heads/main/assets/Logos_de_canales/Blanco/66_somos.png",
     "STREAM": "http://edge02.cdn.omxx.net/live/es/es/unit/somos/index.m3u8"
   },
   {
-    "Nº": 14,
+    "Nº": 15,
     "NOMBRE": "Warner TV",
     "STREAM": "http://200.35.176.154:8000/play/a032",
     "LOGO": "https://raw.githubusercontent.com/Ignac16/Iptv-spain-m3u-1416/refs/heads/main/assets/Logos_de_canales/Blanco/82_wbtv.png"
   },
   {
-    "Nº": 15,
+    "Nº": 16,
     "NOMBRE": "Calle 13",
     "LOGO": "https://raw.githubusercontent.com/Ignac16/Iptv-spain-m3u-1416/refs/heads/main/assets/Logos_de_canales/Blanco/89_c13.png",
     "STREAM": "http://edge02.cdn.omxx.net/live/es/es/unit/calle_13_fhd/index.m3u8"
   },
   {
-    "Nº": 16,
+    "Nº": 17,
     "NOMBRE": "Star Channel",
     "STREAM": "http://edge02.cdn.omxx.net/live/es/es/unit/fox/index.m3u8",
     "LOGO": "https://raw.githubusercontent.com/Ignac16/Iptv-spain-m3u-1416/refs/heads/main/assets/Logos_de_canales/Blanco/90_stc.png"
   },
   {
-    "Nº": 17,
+    "Nº": 18,
     "NOMBRE": "AXN",
     "LOGO": "https://raw.githubusercontent.com/Ignac16/Iptv-spain-m3u-1416/refs/heads/main/assets/Logos_de_canales/Blanco/37_axn.png",
     "STREAM": "http://edge02.cdn.omxx.net/live/es/es/unit/axn_hd/index.m3u8"
   },
   {
-    "Nº": 18,
+    "Nº": 19,
     "NOMBRE": "COSMO",
     "LOGO": "https://raw.githubusercontent.com/Ignac16/Iptv-spain-m3u-1416/refs/heads/main/assets/Logos_de_canales/Blanco/91_cosmo.png",
     "STREAM": "http://edge02.cdn.omxx.net/live/es/es/unit/cosmo_fhd/index.m3u8"
   },
   {
-    "Nº": 19,
+    "Nº": 20,
     "NOMBRE": "SciFi",
     "LOGO": "https://raw.githubusercontent.com/Ignac16/Iptv-spain-m3u-1416/refs/heads/main/assets/Logos_de_canales/Blanco/92_sfi.png",
     "STREAM": "http://edge02.cdn.omxx.net/live/es/es/unit/syfy_fhd/index.m3u8"
   },
   {
-    "Nº": 20,
+    "Nº": 21,
     "NOMBRE": "BBC Series",
     "STREAM": "https://gist.githubusercontent.com/Ignac16/0bb2417986c5bb58a448bdd6a24b7d42/raw/49362e0c8c6c53410e406ca37d9c6ab70e73fe7a/bbc_series.m3u8",
     "LOGO": "https://raw.githubusercontent.com/Ignac16/Iptv-spain-m3u-1416/refs/heads/main/assets/Logos_de_canales/Blanco/85_bbcs.png"
   },
   {
-    "Nº": 21,
+    "Nº": 22,
     "NOMBRE": "National Geographic",
     "STREAM": "http://181.78.12.119:16123/play/ch30",
     "LOGO": "https://raw.githubusercontent.com/Ignac16/Iptv-spain-m3u-1416/refs/heads/main/assets/Logos_de_canales/Blanco/87_natgeo.png"
   },
   {
-    "Nº": 22,
+    "Nº": 23,
     "NOMBRE": "Nat Geo Wild",
     "LOGO": "https://raw.githubusercontent.com/Ignac16/Iptv-spain-m3u-1416/refs/heads/main/assets/Logos_de_canales/Blanco/88_natgeow.png",
     "STREAM": ""
   },
   {
-    "Nº": 23,
+    "Nº": 24,
     "NOMBRE": "BBC Top Gear",
     "STREAM": "https://amg00793-amg00793c50-samsung-es-6971.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-topgearspain-samsunges/playlist.m3u8",
     "LOGO": "https://raw.githubusercontent.com/Ignac16/Iptv-spain-m3u-1416/refs/heads/main/assets/Logos_de_canales/Blanco/83_bbctg.png"
   },
   {
-    "Nº": 24,
+    "Nº": 25,
     "NOMBRE": "Canal Historia",
     "LOGO": "https://raw.githubusercontent.com/Ignac16/Iptv-spain-m3u-1416/refs/heads/main/assets/Logos_de_canales/Blanco/36_historia.png",
     "STREAM": "https://d1k3vzh2ivy22k.cloudfront.net/Historia.m3u8"
   },
   {
-    "Nº": 25,
+    "Nº": 26,
     "NOMBRE": "Odisea",
     "LOGO": "https://raw.githubusercontent.com/Ignac16/Iptv-spain-m3u-1416/refs/heads/main/assets/Logos_de_canales/Blanco/69_ods.png"
   },
   {
-    "Nº": 26,
+    "Nº": 27,
     "NOMBRE": "AMC",
     "LOGO": "https://raw.githubusercontent.com/Ignac16/Iptv-spain-m3u-1416/refs/heads/main/assets/Logos_de_canales/Blanco/34_amc.png",
     "STREAM": "http://edge02.cdn.omxx.net/live/es/es/unit/amc_hd/index.m3u8"
   },
   {
-    "Nº": 27,
+    "Nº": 28,
     "NOMBRE": "Canal Cocina",
     "LOGO": "https://raw.githubusercontent.com/Ignac16/Iptv-spain-m3u-1416/refs/heads/main/assets/Logos_de_canales/Blanco/70_cc.png"
   },
   {
-    "Nº": 28,
+    "Nº": 29,
     "NOMBRE": "DKISS",
     "LOGO": "https://raw.githubusercontent.com/Ignac16/Iptv-spain-m3u-1416/refs/heads/main/assets/Logos_de_canales/Blanco/19_dkiss.png",
     "STREAM": "http://edge02.cdn.omxx.net/live/es/es/unit/dkiss/index.m3u8"
   },
   {
-    "Nº": 29,
+    "Nº": 30,
     "NOMBRE": "DMAX",
     "LOGO": "https://raw.githubusercontent.com/Ignac16/Iptv-spain-m3u-1416/refs/heads/main/assets/Logos_de_canales/Blanco/81_dmax.png",
     "STREAM": "http://edge02.cdn.omxx.net/live/es/es/unit/dmax/index.m3u8"
   },
   {
-    "Nº": 30,
+    "Nº": 31,
     "NOMBRE": "Divinity",
     "LOGO": "https://raw.githubusercontent.com/Ignac16/Iptv-spain-m3u-1416/refs/heads/main/assets/Logos_de_canales/Blanco/16_divinity.png",
     "STREAM": "https://gist.githubusercontent.com/Ignac16/5bc914f4ff5119d16355e7026b8086c8/raw/8d8c860f816374b48b4081039c20f78f0cc98928/dvnty.mpd"
   },
   {
-    "Nº": 31,
+    "Nº": 32,
     "NOMBRE": "Nova",
     "LOGO": "https://raw.githubusercontent.com/Ignac16/Iptv-spain-m3u-1416/refs/heads/main/assets/Logos_de_canales/Blanco/12_nova.png",
     "STREAM": "https://gist.githubusercontent.com/Ignac16/e6f7559ecc75f0de36d3fe5be843cf1d/raw/2f15d1c04cf11b361f57c085ef7c26d9d706c3bb/nova.mpd"
   },
   {
-    "Nº": 32,
+    "Nº": 33,
     "NOMBRE": "Neox",
     "LOGO": "https://raw.githubusercontent.com/Ignac16/Iptv-spain-m3u-1416/refs/heads/main/assets/Logos_de_canales/Blanco/11_neox.png",
     "STREAM": "https://gist.githubusercontent.com/Ignac16/176c39978c382e9f0ad6d3faf6971484/raw/8a7c942e3203229b52e280fa47ffe35890099a23/neox.mpd"
   },
   {
-    "Nº": 33,
+    "Nº": 34,
     "NOMBRE": "MEGA",
     "LOGO": "https://raw.githubusercontent.com/Ignac16/Iptv-spain-m3u-1416/refs/heads/main/assets/Logos_de_canales/Blanco/13_mega.png",
     "STREAM": "https://gist.githubusercontent.com/Ignac16/ff58bffc0b9fd396cd450f82578e9024/raw/04f74676442f8a540ff006fe1210687d3e8b1533/mega.mpd"
   },
   {
-    "Nº": 34,
+    "Nº": 35,
     "NOMBRE": "TRECE",
     "LOGO": "https://raw.githubusercontent.com/Ignac16/Iptv-spain-m3u-1416/refs/heads/main/assets/Logos_de_canales/Blanco/21_13.png",
     "STREAM": "https://play.cdn.enetres.net/091DB7AFBD77442B9BA2F141DCC182F5021/021/playlist.m3u8 "
   },
   {
-    "Nº": 35,
+    "Nº": 36,
     "NOMBRE": "Energy",
     "LOGO": "https://raw.githubusercontent.com/Ignac16/Iptv-spain-m3u-1416/refs/heads/main/assets/Logos_de_canales/Blanco/17_energy.png",
     "STREAM": "https://gist.githubusercontent.com/Ignac16/ab09ad57ddedaa796edf20748bfa46f5/raw/fba227e37b647bfa4f48c99855b8852828c516d8/energy.mpd"
   },
   {
-    "Nº": 36,
+    "Nº": 37,
     "NOMBRE": "FDF",
     "LOGO": "https://raw.githubusercontent.com/Ignac16/Iptv-spain-m3u-1416/refs/heads/main/assets/Logos_de_canales/Blanco/15_fdf.png",
     "STREAM": "https://gist.githubusercontent.com/Ignac16/85211911824e607df4d9c58fbf6d507d/raw/5866de5496c161be7584010ae8ddab0c5a44ce7a/fdf.mpd"
   },
   {
-    "Nº": 37,
+    "Nº": 38,
     "NOMBRE": "A3Series",
     "LOGO": "https://raw.githubusercontent.com/Ignac16/Iptv-spain-m3u-1416/refs/heads/main/assets/Logos_de_canales/Blanco/14_a3s.png",
     "STREAM": "https://gist.githubusercontent.com/Ignac16/a3e935798e50f2c7e30c34d535629df5/raw/a7a16f46bea9eb29d27132b9c593230e6fa434d0/a3s.mpd"
   },
   {
-    "Nº": 38,
+    "Nº": 39,
     "NOMBRE": "BeMad",
     "LOGO": "https://raw.githubusercontent.com/Ignac16/Iptv-spain-m3u-1416/refs/heads/main/assets/Logos_de_canales/Blanco/27_bm.png",
     "STREAM": "https://gist.githubusercontent.com/Ignac16/b1231b2c111f76a3e56bb6892ef8b0e6/raw/258ac6525621d7b078065977436d06964fafed92/bmad.mpd"
   },
   {
-    "Nº": 39,
+    "Nº": 40,
     "NOMBRE": "Squirrel",
     "LOGO": "https://raw.githubusercontent.com/Ignac16/Iptv-spain-m3u-1416/refs/heads/main/assets/Logos_de_canales/Blanco/80_sqr.png",
     "STREAM": "https://squirrel.cdn.plenitas.pro/squirrel-es/hls/master.m3u8"
   },
   {
-    "Nº": 40,
+    "Nº": 41,
     "NOMBRE": "Squirrel DOS",
     "LOGO": "https://raw.githubusercontent.com/Ignac16/Iptv-spain-m3u-1416/refs/heads/main/assets/Logos_de_canales/Blanco/86_sqr2.png",
     "STREAM": "https://squirrel.cdn.plenitas.pro/squirreldos/hls/master.m3u8"
   },
   {
-    "Nº": 41,
+    "Nº": 42,
     "NOMBRE": "BOM Cine",
     "LOGO": "https://raw.githubusercontent.com/Ignac16/Iptv-spain-m3u-1416/refs/heads/main/assets/Logos_de_canales/Blanco/79_bomc.png",
     "STREAM": "https://tsw.streamingwebtv24.it:1936/inteccdn3/inteccdn3/playlist.m3u8 "
   },
   {
-    "Nº": 42,
+    "Nº": 43,
     "NOMBRE": "Planeta de Cine",
     "LOGO": "https://raw.githubusercontent.com/Ignac16/Iptv-spain-m3u-1416/refs/heads/main/assets/Logos_de_canales/Blanco/67_pdc.png",
     "STREAM": "https://planetadecine-tivify.ssai.tcscdn.net/playlist_0.m3u8"
   },
   {
-    "Nº": 43,
+    "Nº": 44,
     "NOMBRE": "Film&Co",
     "LOGO": "https://raw.githubusercontent.com/Ignac16/Iptv-spain-m3u-1416/refs/heads/main/assets/Logos_de_canales/Blanco/68_fac.png",
     "STREAM": "https://filmandco-tivify.ssai.tcscdn.net/playlist_0.m3u8"
   },
   {
-    "Nº": 44,
+    "Nº": 45,
     "NOMBRE": "Acción+",
     "LOGO": "https://raw.githubusercontent.com/Ignac16/Iptv-spain-m3u-1416/refs/heads/main/assets/Logos_de_canales/Blanco/84_accp.png",
     "STREAM": "https://accionplus-tivify.ssai.tcscdn.net/master.m3u8"
-  },
-  {
-    "Nº": 45,
-    "NOMBRE": "Copa del Rey"
   },
   {
     "Nº": 46,
@@ -388,7 +408,9 @@
     "Nº": 71,
     "NOMBRE": "Nickelodeon",
     "STREAM": "http://edge02.cdn.omxx.net/live/es/es/unit/nickelodeon/index.m3u8",
-    "LOGO": ""
+    "LOGO": "",
+    "STREAM_ACTIVE": true,
+    "ALT_STREAMS": []
   },
   {
     "Nº": 72,
